@@ -1,5 +1,11 @@
 # Featherbreak — Pecky's Escape from Harvest Hollow
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/arukh89/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/arukh89/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+Entry for the [turkey-run-game-01 bounty on make.fun](https://make.fun/bounty/turkey-run-game-01).
+
 A turkey escape game for the make.fun turkey-run-game-01 bounty. Thanksgiving dinner is
 tonight, and Pecky the turkey is the main course. Outrun Farmer Bramble across the Harvest
 Hollow farmyard, dodge the five iron ovens and his thrown carving knives, gather the 6 Golden
